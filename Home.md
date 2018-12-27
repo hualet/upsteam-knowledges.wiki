@@ -2,3 +2,5 @@
 
 - [[onboard|onboard]]
 - [[python-distutils-extra|python-distutils-extra]]
+- [[zsync|zsync]]
+- [[appimage|appimage]]
