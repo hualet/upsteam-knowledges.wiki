@@ -4,3 +4,4 @@
 - [[python-distutils-extra|python-distutils-extra]]
 - [[zsync|zsync]]
 - [[appimage|appimage]]
+- [[gnome-keyring|gnome-keyring]]
