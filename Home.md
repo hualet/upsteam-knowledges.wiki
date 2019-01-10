@@ -5,4 +5,4 @@
 - [[zsync|zsync]]
 - [[appimage|appimage]]
 - [[gnome-keyring|gnome-keyring]]
-- [[onboard]]
+- [[dbus|dbus]]
