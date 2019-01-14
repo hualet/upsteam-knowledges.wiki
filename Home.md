@@ -7,3 +7,4 @@
 - [[gnome-keyring|gnome-keyring]]
 - [[dbus|dbus]]
 - [[parted|parted]]
+- [[fontconfig|fontconfig]]
